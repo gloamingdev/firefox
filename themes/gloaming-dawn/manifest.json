@@ -1,0 +1,62 @@
+{
+  "manifest_version": 2,
+  "name": "Gloaming Dawn",
+  "version": "1.0.0",
+  "description": "Gold accent, cyan structs and enums, blue functions, bold definitions. Colors from Dekirisu's Rust Themes for VS Code.",
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "gloaming-dawn@gloaming",
+      "data_collection_permissions": {
+        "required": [
+          "none"
+        ]
+      }
+    }
+  },
+  "theme": {
+    "colors": {
+      "frame": "#0C0F11",
+      "frame_inactive": "#040506",
+      "tab_background_text": "#7E8388",
+      "tab_background_separator": "#040506",
+      "tab_selected": "#101316",
+      "tab_text": "#FFFFFF",
+      "tab_line": "#DDB177",
+      "tab_loading": "#DDB177",
+      "toolbar": "#101316",
+      "toolbar_text": "#C3C6CB",
+      "toolbar_top_separator": "#040506",
+      "toolbar_bottom_separator": "#040506",
+      "toolbar_vertical_separator": "#272B30",
+      "toolbar_field": "#0C0F11",
+      "toolbar_field_text": "#C3C6CB",
+      "toolbar_field_border": "#272B30",
+      "toolbar_field_focus": "#0C0F11",
+      "toolbar_field_text_focus": "#C3C6CB",
+      "toolbar_field_border_focus": "#DDB177",
+      "toolbar_field_highlight": "#433B2E",
+      "toolbar_field_highlight_text": "#FFFFFF",
+      "button_background_hover": "#25292C",
+      "button_background_active": "#1D2128",
+      "icons": "#757A7F",
+      "icons_attention": "#DDB177",
+      "popup": "#1C2027",
+      "popup_text": "#C3C6CB",
+      "popup_border": "#040506",
+      "popup_highlight": "#2A313B",
+      "popup_highlight_text": "#FFFFFF",
+      "sidebar": "#0C0F11",
+      "sidebar_text": "#898D93",
+      "sidebar_border": "#040506",
+      "sidebar_highlight": "#1D2128",
+      "sidebar_highlight_text": "#C3C6CB",
+      "ntp_background": "#101316",
+      "ntp_card_background": "#1C2027",
+      "ntp_text": "#C3C6CB"
+    },
+    "properties": {
+      "color_scheme": "dark",
+      "content_color_scheme": "dark"
+    }
+  }
+}

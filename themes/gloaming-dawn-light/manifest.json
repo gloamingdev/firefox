@@ -1,0 +1,62 @@
+{
+  "manifest_version": 2,
+  "name": "Gloaming Dawn Light",
+  "version": "1.0.0",
+  "description": "Dawn for light backgrounds, derived by tools/light.py. Colors from Dekirisu's Rust Themes for VS Code.",
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "gloaming-dawn-light@gloaming",
+      "data_collection_permissions": {
+        "required": [
+          "none"
+        ]
+      }
+    }
+  },
+  "theme": {
+    "colors": {
+      "frame": "#EDF1F6",
+      "frame_inactive": "#DBE0E4",
+      "tab_background_text": "#7E8389",
+      "tab_background_separator": "#DBE0E4",
+      "tab_selected": "#F3F7FC",
+      "tab_text": "#3E3D3D",
+      "tab_line": "#704800",
+      "tab_loading": "#704800",
+      "toolbar": "#F3F7FC",
+      "toolbar_text": "#3D3F44",
+      "toolbar_top_separator": "#DBE0E4",
+      "toolbar_bottom_separator": "#DBE0E4",
+      "toolbar_vertical_separator": "#D8DEE6",
+      "toolbar_field": "#EDF1F6",
+      "toolbar_field_text": "#3D3F44",
+      "toolbar_field_border": "#D8DEE6",
+      "toolbar_field_focus": "#EDF1F6",
+      "toolbar_field_text_focus": "#3D3F44",
+      "toolbar_field_border_focus": "#704800",
+      "toolbar_field_highlight": "#D7CBB8",
+      "toolbar_field_highlight_text": "#3E3D3D",
+      "button_background_hover": "#D0D6DB",
+      "button_background_active": "#D6DDE9",
+      "icons": "#8D9399",
+      "icons_attention": "#704800",
+      "popup": "#FFFFFF",
+      "popup_text": "#3D3F44",
+      "popup_border": "#DBE0E4",
+      "popup_highlight": "#E4EFFF",
+      "popup_highlight_text": "#3E3D3D",
+      "sidebar": "#EDF1F6",
+      "sidebar_text": "#757980",
+      "sidebar_border": "#DBE0E4",
+      "sidebar_highlight": "#D6DDE9",
+      "sidebar_highlight_text": "#3D3F44",
+      "ntp_background": "#F3F7FC",
+      "ntp_card_background": "#FFFFFF",
+      "ntp_text": "#3D3F44"
+    },
+    "properties": {
+      "color_scheme": "light",
+      "content_color_scheme": "light"
+    }
+  }
+}
